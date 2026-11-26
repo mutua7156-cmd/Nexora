@@ -1,0 +1,27 @@
+NEXORA 2.0 — LOCAL INSTALLATION
+
+This is one independent application package. It uses a local SQLite database by default; PostgreSQL and Docker are optional for a later hosted deployment.
+
+WINDOWS
+1. Install Python 3.11 or newer from https://www.python.org/downloads/ (select “Add Python to PATH”).
+2. Extract this ZIP into a folder.
+3. Double-click install_windows.bat.
+4. When the server starts, open http://127.0.0.1:8000 in your browser.
+5. Create your organisation and owner account on the registration page.
+6. Keep the folder safe: nexora2.db contains your local records and .env contains the secret key.
+
+LINUX / macOS
+1. Install Python 3.11 or newer.
+2. Extract this ZIP, open a terminal in the extracted folder and run: ./run_linux_mac.sh
+3. Open http://127.0.0.1:8000.
+
+STOPPING
+Press Ctrl+C in the terminal/window running NEXORA.
+
+IMPORTANT
+- The local installation is private to the computer running it. It is not automatically accessible to customers on the internet.
+- Do not expose it publicly without HTTPS, production hosting, security review, backups and monitoring.
+- Local SQLite data is stored in nexora2.db in the working directory. Back up that file regularly while the app is stopped.
+- Python is required; this ZIP is not an Android APK or a Windows executable installer.
+- Live payment processing, email verification, password-reset email, SMS/MFA and customer email delivery are not activated. They need external provider accounts and secret credentials.
+- The proposed prices are not validated market prices. Terms/privacy pages are draft templates and require legal review.
